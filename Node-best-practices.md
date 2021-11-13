@@ -1,1 +1,1 @@
-https://github.com/goldbergyoni/nodebestpractices
+Checkout to see the [Node best practices](https://github.com/goldbergyoni/nodebestpractices)
