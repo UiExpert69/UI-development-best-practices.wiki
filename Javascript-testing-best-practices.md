@@ -1,1 +1,1 @@
-Checkout to: https://github.com/goldbergyoni/javascript-testing-best-practices
+Checkout to see the [Javascript testing best practices ](https://github.com/goldbergyoni/javascript-testing-best-practices)
