@@ -1,0 +1,1 @@
+[ JavaScript projects Guidelines](https://github.com/elsewhencode/project-guidelines)
