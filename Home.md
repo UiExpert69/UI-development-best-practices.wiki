@@ -5,3 +5,4 @@ Blogs:
 
 1. [Top-skills-for-new-frontend-developers](https://www.freecodecamp.org/news/top-skills-for-new-frontend-developers/)
 2. [Angulararchitects](https://www.angulararchitects.io/)
+3. [Javascript-conference](https://javascript-conference.com/)
