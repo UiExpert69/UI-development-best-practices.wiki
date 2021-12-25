@@ -2,4 +2,6 @@ Welcome to the UI-development-best-practices wiki!
 
 Blogs:
 
+
 1. [Top-skills-for-new-frontend-developers](https://www.freecodecamp.org/news/top-skills-for-new-frontend-developers/)
+2. [Angulararchitects](https://www.angulararchitects.io/)
