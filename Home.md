@@ -7,3 +7,4 @@ Blogs:
 2. [Angulararchitects](https://www.angulararchitects.io/)
 3. [Javascript-conference](https://javascript-conference.com/)
 4. [100-days-100-projects](https://www.florin-pop.com/blog/2019/09/100-days-100-projects/)
+5. [React tutorials with Video Reference](https://www.pragimtech.com/blog/reactjs/reactjs-introduction/)
