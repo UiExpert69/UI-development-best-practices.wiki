@@ -14,3 +14,4 @@ Useful Links:
 10. [React-icons](https://react-icons.github.io/react-icons/)
 11. [The MEGA Interview Guide ](https://danieldelcore.github.io/mega-interview-guide/#how-to-prepare) - My favourite😎
 12. [Company wise Javascript interview questions](https://javascriptinterviewquestions.com/)
+13. [Frontend Interview Cheatsheet](https://itnext.io/frontend-interview-cheatsheet-that-helped-me-to-get-offer-on-amazon-and-linkedin-cba9584e33c7#84ab)
